@@ -1,0 +1,20 @@
+{
+  "name": "axiom_axle",
+  "package": "axiom-axle",
+  "version": "1.0.0",
+  "title": "مكتبة axiom_axle — مكتبة axle للغة APL للغة APL",
+  "description": "مكتبة axle للغة APL. كلمات عربية للغة APL تلف حزمة axle.",
+  "entry": "axiom_axle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "axiom-axle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "axiom_axle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-axiom_axle"
+}

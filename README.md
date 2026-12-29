@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة axiom_axle للغة APL
 
 مكتبة axle للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `axle`.
